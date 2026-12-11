@@ -113,7 +113,7 @@
           </svg>
         </g>
         <text x="37" y="122" font-size="14" fill="#777777">
-          71 issue comments
+          70 issue comments
         </text>
         <g transform="translate(253,9)" fill="#959da5">
           <svg viewBox="0 0 16 16" width="16" height="16">
@@ -208,7 +208,7 @@
           </svg>
         </g>
         <text x="37" y="102" font-size="14" fill="#777777">
-          193.9 MB used
+          194 MB used
         </text>
         <g transform="translate(253,30)" fill="#959da5">
           <svg viewBox="0 0 16 16" width="16" height="16">
@@ -252,7 +252,7 @@
           These metrics include private contributions
         </text>
         <text x="474" y="31" font-size="10" fill="#666666" font-style="italic" text-anchor="end">
-          Last updated 2026-12-10T12:00:23Z with mjun0812/github-metrics@v5.0.6
+          Last updated 2026-12-11T12:46:33Z with mjun0812/github-metrics@v5.0.6
         </text>
       </svg>
     </g>
